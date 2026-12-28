@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshit Choudhary | Data Analyst &amp; Data Scientist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg-main: #040914;
+      --bg-panel: #071124;
+      --bg-card: #0a162d;
+      --border-glow: rgba(56, 189, 248, 0.22);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+    html.light {
+      --bg-main: #f1f5f9;
+      --bg-panel: #ffffff;
+      --bg-card: #f8fafc;
+      --border-glow: rgba(2, 132, 199, 0.22);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+    }
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(14, 165, 233, 0.14), transparent 36%),
+        radial-gradient(circle at 85% 24%, rgba(37, 99, 235, 0.12), transparent 40%);
+    }
+    .panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-glow);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(125, 211, 252, 0.12);
+    }
+    .subcard {
+      background: var(--bg-card);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .subcard:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 10px 28px rgba(2, 132, 199, 0.14);
+    }
+    .btn-cyan {
+      background: linear-gradient(135deg, #22d3ee 0%, #2563eb 100%);
+      box-shadow: 0 8px 26px rgba(14, 165, 233, 0.38);
+    }
+    .btn-cyan:hover {
+      filter: brightness(1.08);
+    }
+    .muted {
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen">
+
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md border-b border-sky-400/15 bg-[#040914]/85">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-2.5 font-bold text-base tracking-tight shrink-0">
+        <span class="w-8 h-8 rounded-lg btn-cyan flex items-center justify-center text-slate-950 font-mono text-xs font-extrabold">HC</span>
+        <span>Harshit Choudhary</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium muted">
+        <a href="#home" class="hover:text-sky-400 transition">Home</a>
+        <a href="#about" class="hover:text-sky-400 transition">About</a>
+        <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+        <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+        <a href="#certifications" class="hover:text-sky-400 transition">Certifications</a>
+        <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="#contact" class="btn-cyan text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition">
+          Let's Connect
+        </a>
+        <button id="theme-toggle" type="button" aria-label="Toggle theme" class="w-9 h-9 rounded-full subcard flex items-center justify-center text-amber-300 cursor-pointer">
+          <span id="theme-icon">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-5 py-8 space-y-8">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="panel rounded-3xl p-6 sm:p-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/30 text-sky-300 text-xs font-mono uppercase tracking-wider">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Open to Work
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.06]">
+            Hi, I'm <span class="bg-gradient-to-r from-sky-400 to-blue-500 bg-clip-text text-transparent">Harshit Choudhary</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl font-semibold text-sky-400">
+            Data Analyst | Data Science Engineer
+          </p>
+          <p class="text-xs sm:text-sm font-mono uppercase tracking-wider muted">
+            FOCUS: <span class="text-slate-100">Forecasting, SQL Analytics &amp; Applied ML</span>
+          </p>
+
+          <p class="text-sm sm:text-base muted leading-relaxed max-w-2xl">
+            I'm Harshit Choudhary, a B.Tech CSE (Data Science) student at Galgotias University building end-to-end demand forecasting pipelines, SQL-driven analytics workflows, and practical data applications that turn raw operational data into clear decisions.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#projects" class="btn-cyan text-white text-sm font-semibold px-5 py-3 rounded-full transition">
+              View My Projects →
+            </a>
+            <a href="#certifications" class="subcard text-sm font-semibold px-5 py-3 rounded-full">
+              View Credentials
+            </a>
+            <a href="#contact" class="subcard text-sm font-semibold px-5 py-3 rounded-full">
+              Contact Me ✉
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 pt-1 text-xs font-medium">
+            <a href="https://github.com/HarshitChoudhary75" target="_blank" rel="noreferrer" class="subcard px-3.5 py-2 rounded-xl hover:text-sky-300">
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="subcard px-3.5 py-2 rounded-xl text-sky-400">
+              in LinkedIn
+            </a>
+            <a href="mailto:harshitsingh11980@gmail.com" class="subcard px-3.5 py-2 rounded-xl hover:text-sky-300">
+              ✉ Email
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col items-center gap-4">
+          <div class="relative w-full max-w-sm rounded-3xl overflow-hidden border border-sky-400/30 bg-[#0b1933] shadow-2xl">
+            <img
+            src="file:///C:/Users/ASUS/Downloads/my%20photo.jpeg"
+              
+              alt="Harshit Choudhary portrait"
+              class="w-full h-80 object-cover object-top bg-white"
+            />
+            <div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-slate-950/90 border border-sky-400/30 text-xs font-medium text-sky-200 whitespace-nowrap flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Data Analyst &amp; ML Builder
+            </div>
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-2 text-xs font-mono">
+            <span class="subcard px-3 py-1.5 rounded-full text-sky-300">&lt;/&gt; Python &amp; SQL</span>
+            <span class="subcard px-3 py-1.5 rounded-full text-sky-300">Data Science</span>
+            <span class="subcard px-3 py-1.5 rounded-full text-sky-300">Power BI</span>
+            <span class="subcard px-3 py-1.5 rounded-full text-emerald-300">Applied ML</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="panel rounded-3xl p-6 sm:p-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="space-y-3">
+            <p class="text-xs font-mono uppercase tracking-widest text-sky-400">— About Me</p>
+            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+              Driven by Curiosity, <span class="text-sky-400">Built for Impact</span>
+            </h2>
+            <p class="text-sm sm:text-base muted leading-relaxed">
+              I'm a B.Tech CSE (Data Science) student at Galgotias University focused on building reliable analytics pipelines, SQL reconciliation queries, forecasting models, and interactive dashboards that turn raw operational data into measurable decisions.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="subcard rounded-2xl p-5">
+              <h3 class="font-bold text-base mb-1">Problem Solver</h3>
+              <p class="text-xs sm:text-sm muted">Analytical, metric-audited approach to messy multi-table data and business bottlenecks.</p>
+            </div>
+            <div class="subcard rounded-2xl p-5">
+              <h3 class="font-bold text-base mb-1">Continuous Learner</h3>
+              <p class="text-xs sm:text-sm muted">250+ DSA &amp; SQL problems solved alongside rolling-origin forecasting and BI workflows.</p>
+            </div>
+            <div class="subcard rounded-2xl p-5">
+              <h3 class="font-bold text-base mb-1">Execution Focused</h3>
+              <p class="text-xs sm:text-sm muted">Taking models from notebooks into FastAPI endpoints and Streamlit/Power BI views.</p>
+            </div>
+            <div class="subcard rounded-2xl p-5">
+              <h3 class="font-bold text-base mb-1">Decision Storyteller</h3>
+              <p class="text-xs sm:text-sm muted">Translating WAPE, cohorts, and SLA breaches into clear stakeholder actions.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#projects" class="btn-cyan text-white text-sm font-semibold px-5 py-3 rounded-full">
+              Explore Projects
+            </a>
+            <a href="#contact" class="subcard text-sm font-semibold px-5 py-3 rounded-full">
+              Let's Connect →
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-4">
+          <div class="subcard rounded-3xl p-4 space-y-4">
+            <img
+  src="file:///C:/Users/ASUS/Downloads/my%20photo.jpeg"
+  alt="Harshit Choudhary portrait"
+  class="w-full h-80 object-contain object-top bg-white"
+/>
+                 
+            <div class="space-y-3.5 px-1">
+              <div>
+                <p class="text-xs font-mono text-sky-400">Education</p>
+                <p class="font-bold text-sm">B.Tech CSE (Data Science)</p>
+                <p class="text-xs muted">Galgotias University • 2023–2027 • CGPA 8.13</p>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="text-rose-500 text-base leading-none mt-0.5" aria-hidden="true">📍</span>
+                <div>
+                  <p class="text-sm font-bold leading-tight">Location</p>
+                  <p class="text-xs muted mt-0.5">Greater Noida, India</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subcard rounded-2xl px-5 py-4 text-xs sm:text-sm italic muted border-l-2 border-l-sky-400">
+            "I believe in building verifiable data systems that create real operational impact."
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & ARCHITECTURAL PILLARS -->
+    <section id="skills" class="panel rounded-3xl p-6 sm:p-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8 space-y-6">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-widest text-sky-400">— Technical Expertise</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-1">
+              Core Technologies &amp; Analytics Toolkit
+            </h2>
+            <p class="text-sm muted mt-1">
+              Languages, querying engines, BI tools, ML frameworks, and deployment stacks I build with.
+            </p>
+          </div>
+
+          <div id="skill-tabs" class="flex flex-wrap gap-2 text-xs font-semibold">
+            <button data-skill-tab="all" class="skill-tab btn-cyan text-white px-4 py-2 rounded-full cursor-pointer">All</button>
+            <button data-skill-tab="languages" class="skill-tab subcard px-4 py-2 rounded-full cursor-pointer">Languages</button>
+            <button data-skill-tab="analytics" class="skill-tab subcard px-4 py-2 rounded-full cursor-pointer">Data &amp; BI</button>
+            <button data-skill-tab="ml" class="skill-tab subcard px-4 py-2 rounded-full cursor-pointer">AI / ML</button>
+            <button data-skill-tab="backend" class="skill-tab subcard px-4 py-2 rounded-full cursor-pointer">APIs &amp; Tools</button>
+          </div>
+
+          <div id="skills-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5">
+            <div data-cat="languages" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Python</p>
+              <p class="text-[11px] font-mono muted mt-1">LANGUAGE</p>
+            </div>
+            <div data-cat="languages analytics" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">SQL</p>
+              <p class="text-[11px] font-mono muted mt-1">QUERYING</p>
+            </div>
+            <div data-cat="languages" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Java</p>
+              <p class="text-[11px] font-mono muted mt-1">LANGUAGE</p>
+            </div>
+            <div data-cat="analytics" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Power BI</p>
+              <p class="text-[11px] font-mono muted mt-1">BI / DAX</p>
+            </div>
+            <div data-cat="analytics" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Pandas</p>
+              <p class="text-[11px] font-mono muted mt-1">WRANGLING</p>
+            </div>
+            <div data-cat="ml" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">LightGBM</p>
+              <p class="text-[11px] font-mono muted mt-1">FORECASTING</p>
+            </div>
+            <div data-cat="ml" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Scikit-Learn</p>
+              <p class="text-[11px] font-mono muted mt-1">ML</p>
+            </div>
+            <div data-cat="backend" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">FastAPI</p>
+              <p class="text-[11px] font-mono muted mt-1">BACKEND</p>
+            </div>
+            <div data-cat="backend analytics" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Streamlit</p>
+              <p class="text-[11px] font-mono muted mt-1">APPS</p>
+            </div>
+            <div data-cat="backend" class="skill-item subcard rounded-2xl p-5 text-center">
+              <p class="font-bold text-sm">Git / GitHub</p>
+              <p class="text-[11px] font-mono muted mt-1">VERSIONING</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 subcard rounded-3xl p-6 space-y-4">
+          <div class="border-b border-sky-400/20 pb-3">
+            <p class="text-xs font-mono text-sky-400">—</p>
+            <h3 class="text-xl font-extrabold">Architectural Pillars</h3>
+            <p class="text-xs muted mt-1">Core engineering disciplines guiding my data pipelines and production code.</p>
+          </div>
+          <div class="space-y-3">
+            <div class="rounded-2xl p-4 bg-[#071124]/80 border border-sky-400/25">
+              <p class="font-bold text-sm text-sky-300">Forecasting &amp; Backtesting</p>
+              <p class="text-xs muted mt-1">Rolling-origin validation, WAPE tracking, and multi-SKU demand models.</p>
+              <div class="flex flex-wrap gap-1.5 mt-2.5 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-300">LightGBM</span>
+                <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-300">NumPy</span>
+                <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-300">Pandas</span>
+              </div>
+            </div>
+            <div class="rounded-2xl p-4 bg-[#071124]/80 border border-purple-400/25">
+              <p class="font-bold text-sm text-purple-300">Data Science &amp; Analytics</p>
+              <p class="text-xs muted mt-1">Cohort analysis, SQL window functions, KPI parity checks, and BI reporting.</p>
+              <div class="flex flex-wrap gap-1.5 mt-2.5 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-purple-500/15 text-purple-300">SQL</span>
+                <span class="px-2 py-0.5 rounded bg-purple-500/15 text-purple-300">Power BI</span>
+                <span class="px-2 py-0.5 rounded bg-purple-500/15 text-purple-300">Plotly</span>
+              </div>
+            </div>
+            <div class="rounded-2xl p-4 bg-[#071124]/80 border border-amber-400/25">
+              <p class="font-bold text-sm text-amber-300">API &amp; App Delivery</p>
+              <p class="text-xs muted mt-1">Serving inference endpoints and interactive decision tools cleanly.</p>
+              <div class="flex flex-wrap gap-1.5 mt-2.5 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">FastAPI</span>
+                <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">Streamlit</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="panel rounded-3xl p-6 sm:p-10 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-widest text-sky-400">— Selected Work</p>
+          <h2 class="text-3xl font-extrabold tracking-tight mt-1">Featured Projects</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs font-mono">
+          <button data-filter="all" class="filter-btn btn-cyan text-white px-4 py-2 rounded-full cursor-pointer">All</button>
+          <button data-filter="ml" class="filter-btn subcard px-4 py-2 rounded-full cursor-pointer">ML &amp; Forecasting</button>
+          <button data-filter="analytics" class="filter-btn subcard px-4 py-2 rounded-full cursor-pointer">Analytics &amp; BI</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-5">
+        <article data-category="ml analytics" class="project-card subcard rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <p class="text-xs font-mono text-sky-400">DEMAND FORECASTING • 200+ SKUS</p>
+            <h3 class="text-xl font-bold">Project FORESIGHT</h3>
+            <p class="text-sm muted">Demand Forecasting • 200+ SKUs using LightGBM, WAPE, FastAPI &amp; Streamlit.</p>
+          </div>
+          <a href="https://lnkd.in/p/gPh5GvkQ" target="_blank" rel="noreferrer" class="text-xs font-mono text-sky-400 hover:underline">View Post on LinkedIn →</a>
+        </article>
+
+        <article data-category="analytics" class="project-card subcard rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <p class="text-xs font-mono text-sky-400">MOBILITY &amp; SLA ANALYTICS</p>
+            <h3 class="text-xl font-bold">Ola Data Analytics</h3>
+            <p class="text-sm muted">Ride-hailing dispatch, driver metrics, peak pricing &amp; SLA analysis using SQL, Python &amp; Power BI.</p>
+          </div>
+          <a href="https://lnkd.in/p/gRzmzKZb" target="_blank" rel="noreferrer" class="text-xs font-mono text-sky-400 hover:underline">View Post on LinkedIn →</a>
+        </article>
+
+        <article data-category="analytics ml" class="project-card subcard rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <p class="text-xs font-mono text-sky-400">EXPLORATORY &amp; PREDICTIVE ANALYTICS</p>
+            <h3 class="text-xl font-bold">NYC Airbnb Predictor</h3>
+            <p class="text-sm muted">Pricing trends, room classification &amp; customer segmentation using Pandas &amp; Scikit-Learn.</p>
+          </div>
+          <a href="https://lnkd.in/p/gbwkkf2Y" target="_blank" rel="noreferrer" class="text-xs font-mono text-sky-400 hover:underline">View Post on LinkedIn →</a>
+        </article>
+
+        <article data-category="ml" class="project-card subcard rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <p class="text-xs font-mono text-sky-400">HEALTHCARE CLASSIFICATION</p>
+            <h3 class="text-xl font-bold">Heart Stroke Prediction</h3>
+            <p class="text-sm muted">Healthcare classification, risk factor modeling &amp; applied ML with Scikit-Learn.</p>
+          </div>
+          <a href="https://lnkd.in/p/d45fgwXZ" target="_blank" rel="noreferrer" class="text-xs font-mono text-sky-400 hover:underline">View Post on LinkedIn →</a>
+        </article>
+
+        <article data-category="analytics" class="project-card subcard rounded-2xl p-6 flex flex-col justify-between gap-4 md:col-span-2">
+          <div class="space-y-2">
+            <p class="text-xs font-mono text-sky-400">E-COMMERCE ANALYTICS</p>
+            <h3 class="text-xl font-bold">Amazon Sales Analysis</h3>
+            <p class="text-sm muted">E-commerce revenue, order trends &amp; seasonal performance analysis using SQL, Python &amp; BI.</p>
+          </div>
+          <a href="https://lnkd.in/p/geJcWVmb" target="_blank" rel="noreferrer" class="text-xs font-mono text-sky-400 hover:underline">View Post on LinkedIn →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="panel rounded-3xl p-6 sm:p-10 space-y-5">
+      <div>
+        <p class="text-xs font-mono uppercase tracking-widest text-sky-400">— Experience</p>
+        <h2 class="text-3xl font-extrabold tracking-tight mt-1">Internship &amp; Applied Work</h2>
+      </div>
+      <div class="subcard rounded-2xl p-6 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-bold">Data Science &amp; Analytics Intern</h3>
+            <p class="text-sm text-sky-400 font-medium">Zidio Development (AICTE Approved)</p>
+          </div>
+          <span class="text-xs font-mono px-3 py-1 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-300 w-fit">Jul 2026 – Aug 2026</span>
+        </div>
+        <ul class="list-disc list-inside text-sm muted space-y-1.5">
+          <li>Built Project FORESIGHT for 200+ SKUs using Python, Pandas, and LightGBM.</li>
+          <li>Validated temporal splits with rolling-origin backtesting and WAPE metrics.</li>
+          <li>Delivered interactive dashboards and APIs with Streamlit and FastAPI.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="panel rounded-3xl p-6 sm:p-10 space-y-6">
+      <div>
+        <p class="text-xs font-mono uppercase tracking-widest text-sky-400">— Credentials</p>
+        <h2 class="text-3xl font-extrabold tracking-tight mt-1">Certifications</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+        <div class="subcard rounded-2xl p-5">
+          <div class="flex items-start justify-between gap-2">
+            <p class="font-bold">Business Analytics with Excel Beginner Course</p>
+            <span class="text-[11px] font-mono text-sky-400 shrink-0">Dec 2026</span>
+          </div>
+          <p class="text-xs muted mt-1">Simplilearn SkillUp</p>
+        </div>
+        <div class="subcard rounded-2xl p-5">
+          <div class="flex items-start justify-between gap-2">
+            <p class="font-bold">Introduction to Data Science</p>
+            <span class="text-[11px] font-mono text-sky-400 shrink-0">Dec 2026</span>
+          </div>
+          <p class="text-xs muted mt-1">Simplilearn SkillUp</p>
+        </div>
+        <div class="subcard rounded-2xl p-5">
+          <p class="font-bold">Database Design &amp; SQL</p>
+          <p class="text-xs muted mt-1">Oracle Academy</p>
+        </div>
+        <div class="subcard rounded-2xl p-5">
+          <p class="font-bold">Data Analytics Job Simulation</p>
+          <p class="text-xs muted mt-1">Deloitte</p>
+        </div>
+        <div class="subcard rounded-2xl p-5">
+          <p class="font-bold">Data Science Training</p>
+          <p class="text-xs muted mt-1">Zidio Development</p>
+        </div>
+        <div class="subcard rounded-2xl p-5">
+          <p class="font-bold">Design Thinking &amp; Innovation</p>
+          <p class="text-xs muted mt-1">IIT Madras</p>
+        </div>
+        <div class="subcard rounded-2xl p-5">
+          <p class="font-bold">Python Programming</p>
+          <p class="text-xs muted mt-1">GUVI</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="panel rounded-3xl p-6 sm:p-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-6 space-y-5">
+          <p class="text-xs font-mono uppercase tracking-widest text-sky-400">— Let's Connect</p>
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Let's Build Something <span class="text-sky-400">Meaningful.</span>
+          </h2>
+          <p class="text-sm sm:text-base muted leading-relaxed">
+            I'm open to full-time Data Analyst / Data Scientist roles and Jan–Jun 2027 PPO internships across Delhi NCR and Bengaluru.
+          </p>
+
+          <div class="space-y-3 text-sm font-mono">
+            <div class="subcard rounded-2xl px-4 py-3.5 flex items-center justify-between">
+              <span id="email-text">harshitsingh11980@gmail.com</span>
+              <span class="text-xs text-sky-400">EMAIL</span>
+            </div>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="subcard rounded-2xl px-4 py-3.5 flex items-center justify-between text-sky-300">
+              <span>linkedin.com/in/harshit-choudhary</span>
+              <span class="text-xs">LINKEDIN</span>
+            </a>
+            <a href="https://github.com/HarshitChoudhary75" target="_blank" rel="noreferrer" class="subcard rounded-2xl px-4 py-3.5 flex items-center justify-between">
+              <span>github.com/HarshitChoudhary75</span>
+              <span class="text-xs text-sky-400">GITHUB</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button id="copy-email-btn" type="button" class="subcard px-5 py-3 rounded-full text-sm font-semibold cursor-pointer">
+              Copy Email
+            </button>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="btn-cyan text-white px-5 py-3 rounded-full text-sm font-semibold">
+              in Connect on LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="lg:col-span-6 subcard rounded-3xl p-6 sm:p-7 space-y-4">
+          <h3 class="text-lg font-bold flex items-center gap-2">
+            <span class="text-sky-400">✈</span> Send a Direct Message
+          </h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium muted mb-1.5">Your Name</label>
+              <input required type="text" placeholder="e.g. Recruiter Name" class="w-full rounded-xl px-3.5 py-2.5 text-sm bg-[#040914] border border-sky-400/20 focus:outline-none focus:border-sky-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium muted mb-1.5">Your Email</label>
+              <input required type="email" placeholder="name@company.com" class="w-full rounded-xl px-3.5 py-2.5 text-sm bg-[#040914] border border-sky-400/20 focus:outline-none focus:border-sky-400" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-medium muted mb-1.5">Subject</label>
+            <input required type="text" placeholder="Data Analyst / PPO Opportunity" class="w-full rounded-xl px-3.5 py-2.5 text-sm bg-[#040914] border border-sky-400/20 focus:outline-none focus:border-sky-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium muted mb-1.5">Message</label>
+            <textarea required rows="4" placeholder="Tell me about the role, team, or project..." class="w-full rounded-xl px-3.5 py-2.5 text-sm bg-[#040914] border border-sky-400/20 focus:outline-none focus:border-sky-400"></textarea>
+          </div>
+          <button type="submit" class="w-full btn-cyan text-white font-semibold text-sm py-3.5 rounded-2xl cursor-pointer">
+            Send Message →
+          </button>
+          <p id="form-status" class="text-xs text-emerald-400 hidden"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-5 pb-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs muted">
+    <p>© 2026 Harshit Choudhary. Deployed on GitHub Pages at /portfolios/</p>
+    <p class="italic">"Using data to solve real problems and create measurable impact."</p>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('light');
+      themeIcon.textContent = document.documentElement.classList.contains('light') ? '🌙' : '☀';
+    });
+
+    // Skill tabs
+    const skillTabs = document.querySelectorAll('.skill-tab');
+    const skillItems = document.querySelectorAll('.skill-item');
+    skillTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const key = tab.dataset.skillTab;
+        skillTabs.forEach((t) => {
+          t.className = 'skill-tab subcard px-4 py-2 rounded-full cursor-pointer text-xs font-semibold';
+        });
+        tab.className = 'skill-tab btn-cyan text-white px-4 py-2 rounded-full cursor-pointer text-xs font-semibold';
+        skillItems.forEach((item) => {
+          const cats = (item.dataset.cat || '').split(' ');
+          item.style.display = key === 'all' || cats.includes(key) ? '' : 'none';
+        });
+      });
+    });
+
+    // Project filters
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach((b) => {
+          b.className = 'filter-btn subcard px-4 py-2 rounded-full cursor-pointer text-xs font-mono';
+        });
+        btn.className = 'filter-btn btn-cyan text-white px-4 py-2 rounded-full cursor-pointer text-xs font-mono';
+        projectCards.forEach((card) => {
+          const cats = card.dataset.category || '';
+          card.style.display = filter === 'all' || cats.includes(filter) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Copy email
+    const copyBtn = document.getElementById('copy-email-btn');
+    const emailText = document.getElementById('email-text').textContent.trim();
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(emailText);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => (copyBtn.textContent = 'Copy Email'), 1800);
+      } catch {
+        copyBtn.textContent = emailText;
+      }
+    });
+
+    // Form feedback
+    const form = document.getElementById('contact-form');
+    const statusEl = document.getElementById('form-status');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      statusEl.textContent = 'Message prepared locally. Hook this form to Formspree or EmailJS for live inbox delivery.';
+      statusEl.classList.remove('hidden');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
+
+
